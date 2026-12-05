@@ -6,7 +6,8 @@
   "airplane_mode",
   "airtag",
   "dishwasher",
-  "microwave"
+  "microwave",
+  "noise_cancelling"
  ],
  "ready": [],
  "posted": [
@@ -1985,6 +1986,20 @@
     "#everydayscience"
    ],
    "at": "2026-12-05T09:44:25"
+  },
+  {
+   "id": "noise_cancelling",
+   "video": "/home/runner/work/explainer-factory/explainer-factory/out/videos/noise_cancelling.mp4",
+   "title": "How do noise-cancelling headphones create silence?",
+   "caption": "Noise-cancelling headphones don't block sound. They add more sound to cancel it. Here's the trick.",
+   "hashtags": [
+    "#headphones",
+    "#noisecancelling",
+    "#physics",
+    "#howitworks",
+    "#didyouknow"
+   ],
+   "at": "2026-12-05T12:53:28"
   }
  ],
  "topics_done": [
@@ -2033,9 +2048,8 @@
   "https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/",
   "https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/"
  ],
- "counter": 148,
+ "counter": 149,
  "slots_done": [
-  "2026-11-23 14:30",
   "2026-11-23 17:30",
   "2026-11-23 20:30",
   "2026-11-24 08:30",
@@ -2094,7 +2108,8 @@
   "2026-12-04 17:30",
   "2026-12-04 20:30",
   "2026-12-05 08:30",
-  "2026-12-05 11:30"
+  "2026-12-05 11:30",
+  "2026-12-05 14:30"
  ],
  "cycle": 16
 }
