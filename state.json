@@ -5,7 +5,8 @@
   "ai_next_word",
   "airplane_mode",
   "airtag",
-  "dishwasher"
+  "dishwasher",
+  "microwave"
  ],
  "ready": [],
  "posted": [
@@ -2096,6 +2097,20 @@
     "#explained"
    ],
    "at": "2026-12-06T18:48:12"
+  },
+  {
+   "id": "microwave",
+   "video": "/home/runner/work/explainer-factory/explainer-factory/out/videos/microwave.mp4",
+   "title": "How does a microwave heat food?",
+   "caption": "A microwave doesn't heat from the inside. Here's what it really does to the water in your food.",
+   "hashtags": [
+    "#microwave",
+    "#physics",
+    "#howitworks",
+    "#didyouknow",
+    "#everydayscience"
+   ],
+   "at": "2026-12-07T06:47:55"
   }
  ],
  "topics_done": [
@@ -2144,9 +2159,8 @@
   "https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/",
   "https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/"
  ],
- "counter": 156,
+ "counter": 157,
  "slots_done": [
-  "2026-11-25 08:30",
   "2026-11-25 11:30",
   "2026-11-25 14:30",
   "2026-11-25 17:30",
@@ -2205,7 +2219,8 @@
   "2026-12-06 11:30",
   "2026-12-06 14:30",
   "2026-12-06 17:30",
-  "2026-12-06 20:30"
+  "2026-12-06 20:30",
+  "2026-12-07 08:30"
  ],
  "cycle": 17
 }
