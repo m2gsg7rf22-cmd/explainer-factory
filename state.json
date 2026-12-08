@@ -2,7 +2,8 @@
  "used": [
   "ai_agents",
   "ai_image",
-  "ai_next_word"
+  "ai_next_word",
+  "airplane_mode"
  ],
  "ready": [],
  "posted": [
@@ -2177,6 +2178,20 @@
     "#tech"
    ],
    "at": "2026-12-08T06:50:08"
+  },
+  {
+   "id": "airplane_mode",
+   "video": "/home/runner/work/explainer-factory/explainer-factory/out/videos/airplane_mode.mp4",
+   "title": "What does airplane mode actually do?",
+   "caption": "Your phone is shouting at cell towers all day. Here's what airplane mode really switches off.",
+   "hashtags": [
+    "#airplanemode",
+    "#howitworks",
+    "#didyouknow",
+    "#everydaytech",
+    "#explained"
+   ],
+   "at": "2026-12-08T10:01:10"
   }
  ],
  "topics_done": [
@@ -2225,9 +2240,8 @@
   "https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/",
   "https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/"
  ],
- "counter": 162,
+ "counter": 163,
  "slots_done": [
-  "2026-11-26 11:30",
   "2026-11-26 14:30",
   "2026-11-26 17:30",
   "2026-11-26 20:30",
@@ -2286,7 +2300,8 @@
   "2026-12-07 14:30",
   "2026-12-07 17:30",
   "2026-12-07 20:30",
-  "2026-12-08 08:30"
+  "2026-12-08 08:30",
+  "2026-12-08 11:30"
  ],
  "cycle": 18
 }
