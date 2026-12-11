@@ -1,6 +1,7 @@
 {
  "used": [
-  "ai_agents"
+  "ai_agents",
+  "ai_image"
  ],
  "ready": [],
  "posted": [
@@ -2399,6 +2400,20 @@
     "#tech"
    ],
    "at": "2026-12-11T09:51:18"
+  },
+  {
+   "id": "ai_image",
+   "video": "/home/runner/work/explainer-factory/explainer-factory/out/videos/ai_image.mp4",
+   "title": "How does AI turn words into an image?",
+   "caption": "AI image generators start from pure noise and clean it up, step by step. Here's the idea in 60 seconds.",
+   "hashtags": [
+    "#ai",
+    "#aiart",
+    "#midjourney",
+    "#howitworks",
+    "#tech"
+   ],
+   "at": "2026-12-11T12:55:47"
   }
  ],
  "topics_done": [
@@ -2447,9 +2462,8 @@
   "https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/",
   "https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/"
  ],
- "counter": 178,
+ "counter": 179,
  "slots_done": [
-  "2026-11-29 14:30",
   "2026-11-29 17:30",
   "2026-11-29 20:30",
   "2026-11-30 08:30",
@@ -2508,7 +2522,8 @@
   "2026-12-10 17:30",
   "2026-12-10 20:30",
   "2026-12-11 08:30",
-  "2026-12-11 11:30"
+  "2026-12-11 11:30",
+  "2026-12-11 14:30"
  ],
  "cycle": 20
 }
