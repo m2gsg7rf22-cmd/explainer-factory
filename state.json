@@ -1,14 +1,6 @@
 {
  "used": [
-  "ai_agents",
-  "ai_image",
-  "ai_next_word",
-  "airplane_mode",
-  "airtag",
-  "dishwasher",
-  "microwave",
-  "noise_cancelling",
-  "wifi_router"
+  "ai_agents"
  ],
  "ready": [],
  "posted": [
@@ -2393,6 +2385,20 @@
     "#everydaytech"
    ],
    "at": "2026-12-11T06:42:26"
+  },
+  {
+   "id": "ai_agents",
+   "video": "/home/runner/work/explainer-factory/explainer-factory/out/videos/ai_agents.mp4",
+   "title": "What is an AI agent?",
+   "caption": "A chatbot talks. An AI agent acts. Here's the difference in 60 seconds.",
+   "hashtags": [
+    "#ai",
+    "#aiagents",
+    "#artificialintelligence",
+    "#howitworks",
+    "#tech"
+   ],
+   "at": "2026-12-11T09:51:18"
   }
  ],
  "topics_done": [
@@ -2441,9 +2447,8 @@
   "https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/",
   "https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/"
  ],
- "counter": 177,
+ "counter": 178,
  "slots_done": [
-  "2026-11-29 11:30",
   "2026-11-29 14:30",
   "2026-11-29 17:30",
   "2026-11-29 20:30",
@@ -2502,7 +2507,8 @@
   "2026-12-10 14:30",
   "2026-12-10 17:30",
   "2026-12-10 20:30",
-  "2026-12-11 08:30"
+  "2026-12-11 08:30",
+  "2026-12-11 11:30"
  ],
- "cycle": 19
+ "cycle": 20
 }
