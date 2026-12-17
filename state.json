@@ -3,7 +3,8 @@
   "ai_agents",
   "ai_image",
   "ai_next_word",
-  "airplane_mode"
+  "airplane_mode",
+  "airtag"
  ],
  "ready": [],
  "posted": [
@@ -2822,6 +2823,20 @@
     "#explained"
    ],
    "at": "2026-12-17T10:04:22"
+  },
+  {
+   "id": "airtag",
+   "video": "/home/runner/work/explainer-factory/explainer-factory/out/videos/airtag.mp4",
+   "title": "How does an AirTag find your keys without GPS?",
+   "caption": "An AirTag has no GPS. So how does it find your keys? The answer is millions of strangers' phones.",
+   "hashtags": [
+    "#airtag",
+    "#howitworks",
+    "#didyouknow",
+    "#apple",
+    "#everydaytech"
+   ],
+   "at": "2026-12-17T12:45:27"
   }
  ],
  "topics_done": [
@@ -2870,9 +2885,8 @@
   "https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/",
   "https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/"
  ],
- "counter": 209,
+ "counter": 210,
  "slots_done": [
-  "2026-12-05 14:30",
   "2026-12-05 17:30",
   "2026-12-05 20:30",
   "2026-12-06 08:30",
@@ -2931,7 +2945,8 @@
   "2026-12-16 17:30",
   "2026-12-16 20:30",
   "2026-12-17 08:30",
-  "2026-12-17 11:30"
+  "2026-12-17 11:30",
+  "2026-12-17 14:30"
  ],
  "cycle": 23
 }
