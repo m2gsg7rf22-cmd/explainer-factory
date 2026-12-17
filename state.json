@@ -4,7 +4,8 @@
   "ai_image",
   "ai_next_word",
   "airplane_mode",
-  "airtag"
+  "airtag",
+  "dishwasher"
  ],
  "ready": [],
  "posted": [
@@ -2837,6 +2838,20 @@
     "#everydaytech"
    ],
    "at": "2026-12-17T12:45:27"
+  },
+  {
+   "id": "dishwasher",
+   "video": "/home/runner/work/explainer-factory/explainer-factory/out/videos/dishwasher.mp4",
+   "title": "How does a dishwasher actually clean?",
+   "caption": "Your dishwasher uses less water than washing by hand. Here's the trick. Follow for more everyday tech explained.",
+   "hashtags": [
+    "#howitworks",
+    "#didyouknow",
+    "#everydaytech",
+    "#science",
+    "#explained"
+   ],
+   "at": "2026-12-17T15:53:31"
   }
  ],
  "topics_done": [
@@ -2885,9 +2900,8 @@
   "https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/",
   "https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/"
  ],
- "counter": 210,
+ "counter": 211,
  "slots_done": [
-  "2026-12-05 17:30",
   "2026-12-05 20:30",
   "2026-12-06 08:30",
   "2026-12-06 11:30",
@@ -2946,7 +2960,8 @@
   "2026-12-16 20:30",
   "2026-12-17 08:30",
   "2026-12-17 11:30",
-  "2026-12-17 14:30"
+  "2026-12-17 14:30",
+  "2026-12-17 17:30"
  ],
  "cycle": 23
 }
