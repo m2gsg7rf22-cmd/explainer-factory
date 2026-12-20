@@ -1,7 +1,8 @@
 {
  "used": [
   "ai_agents",
-  "ai_image"
+  "ai_image",
+  "ai_next_word"
  ],
  "ready": [],
  "posted": [
@@ -3044,6 +3045,20 @@
     "#tech"
    ],
    "at": "2026-12-20T13:02:34"
+  },
+  {
+   "id": "ai_next_word",
+   "video": "/home/runner/work/explainer-factory/explainer-factory/out/videos/ai_next_word.mp4",
+   "title": "How does ChatGPT-style AI write a whole answer?",
+   "caption": "AI chatbots don't 'know' the answer. They guess one word at a time. Here's how that turns into a whole essay.",
+   "hashtags": [
+    "#ai",
+    "#chatgpt",
+    "#artificialintelligence",
+    "#howitworks",
+    "#tech"
+   ],
+   "at": "2026-12-20T15:47:39"
   }
  ],
  "topics_done": [
@@ -3092,9 +3107,8 @@
   "https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/",
   "https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/"
  ],
- "counter": 225,
+ "counter": 226,
  "slots_done": [
-  "2026-12-08 17:30",
   "2026-12-08 20:30",
   "2026-12-09 08:30",
   "2026-12-09 11:30",
@@ -3153,7 +3167,8 @@
   "2026-12-19 20:30",
   "2026-12-20 08:30",
   "2026-12-20 11:30",
-  "2026-12-20 14:30"
+  "2026-12-20 14:30",
+  "2026-12-20 17:30"
  ],
  "cycle": 25
 }
