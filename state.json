@@ -7,7 +7,8 @@
   "airtag",
   "dishwasher",
   "microwave",
-  "noise_cancelling"
+  "noise_cancelling",
+  "wifi_router"
  ],
  "ready": [],
  "posted": [
@@ -3512,6 +3513,20 @@
     "#didyouknow"
    ],
    "at": "2026-12-27T06:53:30"
+  },
+  {
+   "id": "wifi_router",
+   "video": "/home/runner/work/explainer-factory/explainer-factory/out/videos/wifi_router.mp4",
+   "title": "How does Wi-Fi turn the internet into invisible waves?",
+   "caption": "Your router turns the internet into invisible radio waves. Here's the full journey from the cable to your phone.",
+   "hashtags": [
+    "#wifi",
+    "#router",
+    "#howitworks",
+    "#didyouknow",
+    "#everydaytech"
+   ],
+   "at": "2026-12-27T10:01:06"
   }
  ],
  "topics_done": [
@@ -3560,9 +3575,8 @@
   "https://techcrunch.com/2026/11/06/crusoe-sells-troubled-wyoming-data-center-project-to-google/",
   "https://techcrunch.com/2026/11/06/openai-reportedly-raises-an-additional-11-billion-at-a-1-25-trillion-valuation/"
  ],
- "counter": 258,
+ "counter": 259,
  "slots_done": [
-  "2026-12-15 11:30",
   "2026-12-15 14:30",
   "2026-12-15 17:30",
   "2026-12-15 20:30",
@@ -3621,7 +3635,8 @@
   "2026-12-26 14:30",
   "2026-12-26 17:30",
   "2026-12-26 20:30",
-  "2026-12-27 08:30"
+  "2026-12-27 08:30",
+  "2026-12-27 11:30"
  ],
  "cycle": 28
 }
